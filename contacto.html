@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Urban Kicks - Contacto</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header>
+    <h1>Urban Kicks</h1>
+    <p>Contacto y finalización del pedido</p>
+
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="carrito.html">Carrito</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Formulario de contacto</h2>
+      <p>
+        Completa este formulario para ponerte en contacto con nosotros o para solicitar
+        información sobre tu pedido. También puedes utilizarlo para indicar tus preferencias
+        antes de finalizar la compra.
+      </p>
+
+      <form action="#" method="post">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" name="correo" required>
+
+        <label for="telefono">Teléfono</label>
+        <input type="tel" id="telefono" name="telefono">
+
+        <label for="modelo">Modelo de zapatilla de interés</label>
+        <select id="modelo" name="modelo">
+          <option value="">Selecciona un modelo</option>
+          <option value="adidas-samba">Adidas Samba</option>
+          <option value="adidas-gazelle">Adidas Gazelle</option>
+          <option value="adidas-campus">Adidas Campus 00s</option>
+          <option value="nike-air-force-1">Nike Air Force 1</option>
+          <option value="nike-dunk-low">Nike Dunk Low</option>
+          <option value="nike-air-max-90">Nike Air Max 90</option>
+        </select>
+
+        <label for="talla">Talla</label>
+        <input type="number" id="talla" name="talla" min="36" max="47">
+
+        <label for="mensaje">Mensaje o comentarios</label>
+        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe aquí tu consulta o los detalles de tu pedido"></textarea>
+
+        <label for="pago">Método de pago preferido</label>
+        <select id="pago" name="pago">
+          <option value="">Selecciona una opción</option>
+          <option value="tarjeta">Tarjeta</option>
+          <option value="paypal">PayPal</option>
+          <option value="transferencia">Transferencia bancaria</option>
+        </select>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="condiciones" name="condiciones" required>
+          <label for="condiciones">Acepto las condiciones de compra y la política de privacidad</label>
+        </div>
+
+        <button type="submit">Enviar formulario</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Información adicional</h2>
+      <p>
+        Nuestro equipo revisará tu solicitud lo antes posible. Esta página ha sido diseñada
+        como parte de una práctica de HTML y CSS, por lo que el formulario tiene una finalidad
+        demostrativa y no procesa pedidos reales.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
